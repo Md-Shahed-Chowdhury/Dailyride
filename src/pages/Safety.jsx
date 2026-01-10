@@ -36,7 +36,7 @@ export const Safety = () => {
                     <Button variant="ghost" size="sm" className="text-indigo-600">Call</Button>
                  </div>
                  <div className="flex justify-between items-center p-3 bg-slate-50 rounded-lg">
-                    <span>DailyRide Safety Line</span>
+                    <span>NittoJatra Safety Line</span>
                     <Button variant="ghost" size="sm" className="text-indigo-600">Call</Button>
                  </div>
                  <div className="flex justify-between items-center p-3 bg-slate-50 rounded-lg">
@@ -89,7 +89,7 @@ export const Safety = () => {
                  <AlertTriangle className="w-5 h-5 text-amber-600 flex-shrink-0" />
                  <div>
                     <h4 className="font-semibold text-amber-900 text-sm">Ride Backup</h4>
-                    <p className="text-amber-800/80 text-xs mt-1">If your scheduled driver cancels last minute, DailyRide provides a backup ride or a taxi refund automatically.</p>
+                    <p className="text-amber-800/80 text-xs mt-1">If your scheduled driver cancels last minute, NittoJatra provides a backup ride or a taxi refund automatically.</p>
                  </div>
               </div>
            </Card>

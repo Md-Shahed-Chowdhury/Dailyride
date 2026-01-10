@@ -18,7 +18,7 @@ export const Signup = () => {
       <Card className="w-full max-w-md p-8">
         <div className="text-center mb-8">
           <h1 className="text-2xl font-bold text-slate-900">Create Account</h1>
-          <p className="text-slate-500 mt-2">Join DailyRide community</p>
+          <p className="text-slate-500 mt-2">Join NittoJatra community</p>
         </div>
 
         <div className="bg-slate-100 p-1 rounded-lg flex mb-6">

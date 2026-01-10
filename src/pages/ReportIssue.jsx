@@ -54,7 +54,7 @@ export const ReportIssue = () => {
         </div>
         <div>
           <h1 className="text-2xl font-bold text-slate-900">Report an Issue</h1>
-          <p className="text-slate-500 text-sm">Help us keep DailyRide safe and reliable.</p>
+          <p className="text-slate-500 text-sm">Help us keep NittoJatra safe and reliable.</p>
         </div>
       </div>
 

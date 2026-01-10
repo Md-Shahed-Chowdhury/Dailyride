@@ -32,7 +32,7 @@ export const Landing = () => {
       <section className="bg-slate-50 py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-3xl font-bold tracking-tight text-slate-900">Why choose DailyRide?</h2>
+            <h2 className="text-3xl font-bold tracking-tight text-slate-900">Why choose NittoJatra?</h2>
           </div>
           <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
             {[

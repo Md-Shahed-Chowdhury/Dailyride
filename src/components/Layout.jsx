@@ -18,7 +18,7 @@ export const Layout = ({ children }) => {
       </main>
       <footer className="bg-white border-t border-slate-100 py-8">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-slate-500 text-sm">
-          <p>&copy; {new Date().getFullYear()} DailyRide. Safe & Reliable Daily Commutes.</p>
+          <p>&copy; {new Date().getFullYear()} NittoJatra. Safe & Reliable Daily Commutes.</p>
         </div>
       </footer>
     </div>

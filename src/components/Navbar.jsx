@@ -15,7 +15,6 @@ export const Navbar = () => {
         { name: 'Dashboard', path: '/dashboard', icon: Car },
         { name: 'Post Ride', path: '/create-ride', icon: Search },
         { name: 'Manage Routes', path: '/my-rides', icon: MapPin },
-        { name: 'Safety', path: '/safety', icon: ShieldCheck },
       ]
     : [
         { name: 'Dashboard', path: '/dashboard', icon: Car },
@@ -35,7 +34,7 @@ export const Navbar = () => {
               <div className="bg-indigo-600 p-1.5 rounded-lg">
                 <Car className="h-6 w-6 text-white" />
               </div>
-              <span className="font-bold text-xl text-slate-800 tracking-tight">Daily<span className="text-indigo-600">Ride</span></span>
+              <span className="font-bold text-xl text-slate-800 tracking-tight">Nitto<span className="text-indigo-600">Jatra</span></span>
             </Link>
           </div>
 

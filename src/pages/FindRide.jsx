@@ -29,7 +29,7 @@ export const FindRide = () => {
       
       {/* Search Header */}
       <div className="mb-8">
-        <h1 className="text-3xl font-bold text-slate-900 mb-2">Find Your Daily Ride</h1>
+        <h1 className="text-3xl font-bold text-slate-900 mb-2">Find Your NittoJatra</h1>
         <p className="text-slate-500">Search for fixed-route commutes matching your schedule.</p>
       </div>
 
